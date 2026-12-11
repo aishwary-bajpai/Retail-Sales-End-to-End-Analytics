@@ -45,4 +45,4 @@ Retail chains often lose margin and stock efficiency due to unrecorded POS produ
 - `data/` — Raw (`retail_store_sales.csv`) and cleaned (`cleaned_sales.csv`) datasets.
 - `notebooks/` — End-to-end data cleaning, statistical hypothesis testing, and EDA notebook (`data_cleaning.ipynb`).
 - `dashboard/` — Interactive Power BI report (`Retail_Sales_Dashboard.pbix`) and high-resolution previews.
--
+
